@@ -26,24 +26,33 @@ Coursework and independent extensions are kept separate so the origin of each pr
 
 ## Featured Work
 
-### Token Toolkit
-**Java · Object-Oriented Programming · Text Processing**
+### 🃏 Arcana Card Catalog
+**Java · OOP · Inheritance · Polymorphism**
 
-My first portfolio project grows from a CS160 exercise implementing a Java `Token` class. The course exercise established the OOP foundation; the independent extension will turn that abstraction into a small text-processing tool.
+A collection-management project growing directly from my completed CS160 **Mystical Creature Cards** assignment. The original program modeled `CollectorCard → FantasyCard → CreatureCard` and used the hierarchy through a shared base type. The independent extension is turning that model into a searchable card catalog.
 
 | | |
 |---|---|
-| **Course** | CS160 — Intermediate Computer Programming |
-| **Foundation** | Classes, encapsulation, constructors, methods |
-| **Planned extension** | Tokenization, analysis, testing, CLI |
+| **Course foundation** | Three-level inheritance hierarchy |
+| **Verified coursework** | 34/34 · all grading tests passed |
+| **Extension direction** | Collection management, search, filtering, CLI |
 | **Status** | 🟡 In development |
 
 ```text
-Text Input  →  Tokenizer  →  Token Objects  →  Analyzer  →  Results
+CollectorCard → FantasyCard → CreatureCard
+       │
+       └────────→ Card Catalog → Search · Filter · Browse
 ```
 
-[**Explore Token Toolkit →**](year-01-freshman/fall/cs160-intermediate-programming/projects/token-toolkit/README.md)  
-[View its coursework origin →](year-01-freshman/fall/cs160-intermediate-programming/coursework/token-class/README.md)
+[**Explore Arcana Card Catalog →**](year-01-freshman/fall/cs160-intermediate-programming/projects/arcana-card-catalog/README.md)  
+[View the completed coursework →](year-01-freshman/fall/cs160-intermediate-programming/coursework/mystical-creature-cards/README.md)
+
+### Token Toolkit
+**Java · Object-Oriented Programming · Text Processing**
+
+An earlier CS160 extension growing from a small `Token` class exercise into a planned text-processing tool.
+
+[Explore Token Toolkit →](year-01-freshman/fall/cs160-intermediate-programming/projects/token-toolkit/README.md)
 
 ---
 
@@ -55,7 +64,7 @@ Text Input  →  Tokenizer  →  Token Objects  →  Analyzer  →  Results
 
 | Course | Focus | Portfolio Work |
 |---|---|---|
-| **CS160 · Intermediate Computer Programming** | Java & OOP | [Token Toolkit →](year-01-freshman/fall/cs160-intermediate-programming/projects/token-toolkit/README.md) |
+| **CS160 · Intermediate Computer Programming** | Java & OOP | [Arcana Card Catalog →](year-01-freshman/fall/cs160-intermediate-programming/projects/arcana-card-catalog/README.md) · [Token Toolkit →](year-01-freshman/fall/cs160-intermediate-programming/projects/token-toolkit/README.md) |
 
 **Spring 2027** · Courses will be added as I take them.
 
@@ -83,8 +92,6 @@ research/               ← research-oriented work as it develops
 assets/                 ← demos, diagrams, and project media
 ```
 
-The structure is intentionally designed to grow without turning the landing page into a coursework archive.
-
 ## What I care about
 
 - **Authenticity** — projects stay traceable to work I actually did.
@@ -97,7 +104,7 @@ The structure is intentionally designed to grow without turning the landing page
 
 <div align="center">
 
-**Current focus: CS160 · Token Toolkit**
+**Current focus: CS160 · Java object-oriented design**
 
 This portfolio will evolve through graduation.
 
